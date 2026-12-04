@@ -4,17 +4,17 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/Build.yml':
-        - 'actions/checkout@v3.7.0'
+        - 'actions/checkout@v7.0.1'
         - 'mathieudutour/github-tag-action@v6.1'
         - 'mikepenz/action-junit-report@v3.8.0'
     '.github/workflows/Publish-Website.yml':
-        - 'actions/checkout@v3.7.0'
+        - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v2.3.4'
         - 'jamesives/github-pages-deploy-action@releases/v3'
 dependencies:
-    'actions/checkout@v3.7.0':
-        ref: 'v3.7.0'
-        commit: 'sha1-a37ce9120846195fa4ece8f58b268e6043cb2f26'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
     'actions/setup-python@v2.3.4':
