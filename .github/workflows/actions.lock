@@ -10,7 +10,7 @@ workflows:
     '.github/workflows/Publish-Website.yml':
         - 'actions/checkout@v3.7.0'
         - 'actions/setup-python@v2.3.4'
-        - 'jamesives/github-pages-deploy-action@3.7.1'
+        - 'jamesives/github-pages-deploy-action@v4.9.0'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v3.7.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
@@ -30,9 +30,9 @@ dependencies:
         commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
         owner_id: 9919
         repo_id: 1217640442
-    'jamesives/github-pages-deploy-action@3.7.1':
-        ref: '3.7.1'
-        commit: 'sha1-132898c54c57c7cc6b80eb3a89968de8fc283505'
+    'jamesives/github-pages-deploy-action@v4.9.0':
+        ref: 'v4.9.0'
+        commit: 'sha1-fa24774553152dd7873cd16ebd8d959b010c5445'
         owner_id: 10888441
         repo_id: 173468816
     'mathieudutour/github-tag-action@v7.0.0':
